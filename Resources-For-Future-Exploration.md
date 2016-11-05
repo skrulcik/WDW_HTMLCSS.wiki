@@ -1,6 +1,3 @@
-
-# Resources For Future Exploration
-
 ## Reference and Tutorial Websites
 
   - __W3Schools__: A great quick reference when you need a 30-second refresher on a HTML tag or CSS property. Its *reference* section has less verbose descriptions than a tutorial website, and its *try-it* examples are short and to the point. There are also tutorials on W3Schools, but in my opinion the reference is where its at. [HTML Tutorial](http://www.w3schools.com/html/default.asp) - [HTML Reference](http://www.w3schools.com/tags/default.asp) - [CSS Tutorial](http://www.w3schools.com/css/default.asp) - [CSS Properties](http://www.w3schools.com/cssref/default.asp) - [CSS Selectors](http://www.w3schools.com/cssref/css_selectors.asp)
